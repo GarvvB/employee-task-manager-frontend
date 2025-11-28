@@ -224,4 +224,4 @@ This project is created for educational purposes.
 
 ---
 
-⭐ If you found this project helpful, please give it a star!
+Track - 1: ProU Technology Frontend Web Application
