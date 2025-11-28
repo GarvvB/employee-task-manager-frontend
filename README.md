@@ -21,15 +21,18 @@ A modern, responsive React application for managing employee tasks using mock da
 ## 🎥 Screenshots
 
 ### Dashboard View
-![Dashboard](https://via.placeholder.com/800x450/4F46E5/FFFFFF?text=Dashboard+with+Statistics+%26+Task+List)
+<img width="1904" height="1028" alt="image" src="https://github.com/user-attachments/assets/fd31267c-ec90-4d44-998d-99fc8e6a339b" />
+
 *Main dashboard showing statistics cards, task list, and employee list*
 
 ### Task Filtering
-![Filters](https://via.placeholder.com/800x450/10B981/FFFFFF?text=Task+Filtering+by+Status+%26+Employee)
+<img width="1919" height="1034" alt="image" src="https://github.com/user-attachments/assets/fd726b43-0f59-44d9-92b0-a4f1ba1dce34" />
+
 *Advanced filtering options for tasks*
 
 ### Add Task Modal
-![Add Task](https://via.placeholder.com/800x450/F59E0B/FFFFFF?text=Add+Task+Modal+Form)
+<img width="1917" height="985" alt="image" src="https://github.com/user-attachments/assets/327aadcb-415c-4feb-8956-7a5a8d16b50d" />
+
 *Modal form for creating new tasks*
 
 ## 🚀 Tech Stack
