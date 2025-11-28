@@ -1,0 +1,86 @@
+{
+  "employees": [
+    {
+      "id": 1,
+      "name": "John Doe",
+      "role": "Frontend Developer",
+      "email": "john.doe@company.com"
+    },
+    {
+      "id": 2,
+      "name": "Jane Smith",
+      "role": "Backend Developer",
+      "email": "jane.smith@company.com"
+    },
+    {
+      "id": 3,
+      "name": "Mike Johnson",
+      "role": "Full Stack Developer",
+      "email": "mike.johnson@company.com"
+    },
+    {
+      "id": 4,
+      "name": "Sarah Williams",
+      "role": "UI/UX Designer",
+      "email": "sarah.williams@company.com"
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Design landing page mockup",
+      "status": "Completed",
+      "dueDate": "2024-01-15",
+      "employeeId": 4
+    },
+    {
+      "id": 2,
+      "title": "Implement user authentication",
+      "status": "In Progress",
+      "dueDate": "2024-01-20",
+      "employeeId": 2
+    },
+    {
+      "id": 3,
+      "title": "Create responsive navbar",
+      "status": "Completed",
+      "dueDate": "2024-01-10",
+      "employeeId": 1
+    },
+    {
+      "id": 4,
+      "title": "Setup database schema",
+      "status": "Completed",
+      "dueDate": "2024-01-12",
+      "employeeId": 2
+    },
+    {
+      "id": 5,
+      "title": "Build REST API endpoints",
+      "status": "In Progress",
+      "dueDate": "2024-01-25",
+      "employeeId": 3
+    },
+    {
+      "id": 6,
+      "title": "Write unit tests",
+      "status": "Pending",
+      "dueDate": "2024-01-30",
+      "employeeId": 3
+    },
+    {
+      "id": 7,
+      "title": "Optimize database queries",
+      "status": "Pending",
+      "dueDate": "2024-02-05",
+      "employeeId": 2
+    },
+    {
+      "id": 8,
+      "title": "Design user dashboard",
+      "status": "In Progress",
+      "dueDate": "2024-01-22",
+      "employeeId": 4
+    }
+  ]
+}
